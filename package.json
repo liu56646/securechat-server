@@ -1,12 +1,12 @@
 {
   "name": "securechat-server",
   "version": "1.0.0",
-  "description": "SecureEnclave Chat中央服务器",
+  "description": "SecureEnclave Chat 中央服务器原型（设备注册与发现在线设备；消息中继尚未实现）",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
     "dev": "node server.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --check server.js"
   },
   "keywords": [
     "secure",
@@ -26,6 +26,6 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/securechat-server.git"
+    "url": "https://github.com/liu56646/securechat-server.git"
   }
 }
